@@ -53,6 +53,16 @@ class MyClass
 
 ## Change Log
 
+-   3.1.6 (25 Feb 2025)
+    -   Set WHEN_AVAILABLE_DATA to true in new repositories, so now no data will be updated if not passed in the request
+-   3.1.5 (16 Feb 2025)
+    -   Add `listAll`, `listAllPublished`, `listAllModels`, `listAllPublishedModels`, `count` and `countPublished`
+    -   first loads collection of one item now
+    -   Add helper function for repository.
+    -   Add ModuleDelete command
+-   3.1.4 (30 Sep 2024)
+    -   Add published scope (user will add to models that need it)
+    -   Add `findBy`, `forUser` and `forCustomer` scopes to all models
 -   3.1.0 (29 Sep 2024)
     -   Update codebase to support laravel 11+
     -   Remove Carbon `setWeekStartsAt` and `setWeekEndsAt` as it was removed from carbon.
