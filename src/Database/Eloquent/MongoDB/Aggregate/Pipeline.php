@@ -301,7 +301,7 @@ class Pipeline
      */
     protected function praseDate(DateTimeInterface $date)
     {
-        return new UTCDateTime($date->format('Uv'));
+        return new UTCDateTime((int) $date->format('Uv'));
     }
 
     /**
